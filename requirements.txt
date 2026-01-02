@@ -1,0 +1,39 @@
+# ----------------------------
+# Core utilities
+# ----------------------------
+numpy
+opencv-python
+Pillow
+scikit-learn
+requests
+
+# ----------------------------
+# Selenium Web Scraping
+# ----------------------------
+selenium
+
+# ----------------------------
+# Auto-labeling (Grounded SAM2)
+# ----------------------------
+autodistill
+autodistill-grounded-sam-2
+supervision
+
+# ----------------------------
+# Deep Learning (CPU-safe)
+# ----------------------------
+torch
+torchvision
+transformers
+einops
+
+# ----------------------------
+# YOLOv8
+# ----------------------------
+ultralytics
+
+# ----------------------------
+# Visualization / Optional
+# ----------------------------
+matplotlib
+roboflow

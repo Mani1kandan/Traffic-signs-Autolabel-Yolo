@@ -1,0 +1,9 @@
+path: data
+train: images/train
+val: images/val
+
+names:
+  # 0: stop_sign
+  # 1: yield_sign
+  # 2: speed_limit
+  # 3: no_entry
